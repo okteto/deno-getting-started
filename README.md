@@ -60,7 +60,7 @@ Without explaining every line of the above manifest, let's highlight and explain
 - `command`: the start command of the development container.
 - `forward`: a list of ports to forward from your local machine to your development container.
 
-You can get more details about the Okteto manifest at our [official documentation site](https://okteto.com/docs/reference/manifest/index.html).
+You can get more details about the Okteto manifest at our [official documentation site](https://www.okteto.com/docs/reference/okteto-manifest/).
 
 ## Step 5: Activate Your Development Container
 
